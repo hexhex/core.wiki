@@ -23,6 +23,7 @@ Put this book on your bedside table: [http://www2.research.att.com/~bs/3rd.html 
 
 Here are some nice references and manuals that cover many aspects of C++:
 
+* http://en.cppreference.com/
 * http://www.parashift.com/c++-faq-lite/
 * http://cppannotations.sourceforge.net/cppannotations/html/
 * http://www.sgi.com/tech/stl/
