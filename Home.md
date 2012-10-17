@@ -1,6 +1,6 @@
 ## Welcome to the hexhex core wiki!
 
-Prospective and new project members should read [NewDeveloper] and [CxxDebuggingTutorial].
+Prospective and new project members should read [NewDeveloper][NewDeveloper] and [CxxDebuggingTutorial][CxxDebuggingTutorial].
 
 ## Starting Points
 
@@ -10,4 +10,4 @@ Prospective and new project members should read [NewDeveloper] and [CxxDebugging
 
 ## Other Pages
 
-* [LibraryVersions]
+* [LibraryVersions][LibraryVersions]
