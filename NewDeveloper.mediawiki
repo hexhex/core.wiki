@@ -1,7 +1,5 @@
 = New developer information =
 
-= TODO: adjust this page to GIT! =
-
 Follow the next steps if you want to help developing [http://sourceforge.net/projects/dlvhex/ DLVHEX] and its plugins.
 
 # Create a Sourceforge account: http://sourceforge.net/account/registration/
