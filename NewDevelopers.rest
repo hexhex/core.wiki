@@ -1,6 +1,6 @@
-= New developer information =
+== New developer information ==
 
-= To be adjusted to git (below is the old version using subversion) =
+== To be adjusted to git (below is the old version using subversion) ==
 
 Follow the next steps if you want to help developing [http://sourceforge.net/projects/dlvhex/ DLVHEX] and its plugins.
 
