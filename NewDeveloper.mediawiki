@@ -101,7 +101,7 @@ Use [http://www.stack.nl/~dimitri/doxygen/ doxygen] to generate various formats 
 
 Thank you.
 
-PS: [http://cobaia.net/2010/09/top-funny-source-code-comments/ This] is also a small code-comment HOWTO :D
+PS: [https://deconectat.wordpress.com/2010/09/23/top-funny-source-code-comments/ This] is also a small code-comment HOWTO :D
 
 == Commit messages ==
 
